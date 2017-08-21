@@ -1,0 +1,1 @@
+If you are using LMMS to process the MIDI output from Audovia and there is a percussion channel you should select that percussion channel in LMMS and open the Soundfont Player window.  There you can set the bank to 128 and the patch to 0.  This should result in the percussion track playing properly.
