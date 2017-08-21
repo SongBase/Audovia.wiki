@@ -5,4 +5,4 @@ If this happens, Right click on the Audovia shortcut and run as administrator. A
 
 Here are the connection parameters for read-only access to our PostgreSQL shared database.  You will need to substitute your own ElephantSQL user name and password.
 
-![PostgreSQL](https://lh3.googleusercontent.com/-rcs5O5JKn7g/VLKz9jDRRsI/AAAAAAAAC4c/xwMkR-FSRXk/s530-p/Postgres%2BConnection.png)
+![PostgreSQL](http://audovia.com/image/Connection.png)
