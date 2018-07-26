@@ -8,4 +8,4 @@ If this happens, Right click on the Audovia shortcut and run as administrator. A
 ### Shared Database
 Here are the connection parameters for read-only access to our PostgreSQL shared database.  You will need to substitute your own ElephantSQL user name and password.
 
-![PostgreSQL](https://songbase.github.io/image/Postgres Connection.png)
+![PostgreSQL](https://songbase.github.io/image/Postgres%20Connection.png)
